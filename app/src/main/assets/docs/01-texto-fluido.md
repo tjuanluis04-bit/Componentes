@@ -908,3 +908,676 @@ Para completar la clasificación, también deben identificarse las modalidades t
 20.23. Texto comparativo.
 20.24. Texto de investigación.
 20.25. Texto de revisión bibliográfica.
+
+### CONTINUACIÓN DEL INVENTARIO TAXONÓMICO DE LOS COMPONENTES DE UN TEXTO FLUIDO Y SIN VIÑETAS
+
+Parte 2. Descomposición lingüística, sintáctica, semántica, discursiva, estilística y cognitiva avanzada.
+
+Esta continuación amplía las categorías anteriores e incorpora subdivisiones más especializadas, mecanismos de construcción del discurso, recursos de expresión, estructuras lingüísticas y fenómenos que intervienen en la elaboración de textos en prosa.
+
+
+### 22. UNIDADES LINGÜÍSTICAS Y NIVELES DE ANÁLISIS
+
+
+### 22.1. Niveles de organización lingüística
+
+22.1.1. Nivel fonético: estudia los sonidos del habla.
+22.1.2. Nivel fonológico: estudia los fonemas y sus relaciones.
+22.1.3. Nivel morfológico: estudia la estructura interna de las palabras.
+22.1.4. Nivel léxico: estudia el vocabulario.
+22.1.5. Nivel sintáctico: estudia la organización de las palabras en estructuras.
+22.1.6. Nivel semántico: estudia los significados.
+22.1.7. Nivel pragmático: estudia el significado en contexto.
+22.1.8. Nivel textual: estudia la organización del texto completo.
+22.1.9. Nivel discursivo: estudia el uso del lenguaje en situaciones comunicativas.
+22.1.10. Nivel retórico: estudia los procedimientos de construcción expresiva y persuasiva.
+
+### 22.2. Unidades lingüísticas
+
+22.2.1. Rasgo distintivo.
+22.2.2. Fonema.
+22.2.3. Alófono.
+22.2.4. Sílaba.
+22.2.5. Morfema.
+22.2.6. Lexema.
+22.2.7. Palabra.
+22.2.8. Sintagma.
+22.2.9. Cláusula.
+22.2.10. Oración.
+22.2.11. Enunciado.
+22.2.12. Párrafo.
+22.2.13. Secuencia textual.
+22.2.14. Texto.
+22.2.15. Discurso.
+
+### 23. ESTRUCTURA INTERNA DE LAS PALABRAS
+
+
+### 23.1. Componentes morfológicos
+
+23.1.1. Raíz: elemento léxico fundamental.
+23.1.2. Lexema: base que aporta el significado léxico.
+23.1.3. Morfema: unidad mínima con significado gramatical o léxico.
+23.1.4. Tema: base sobre la que se construyen determinadas formas flexivas.
+23.1.5. Base léxica: forma sobre la que actúa un procedimiento morfológico.
+23.1.6. Afijo: morfema que se añade a una base.
+23.1.7. Alomorfo: variante formal de un mismo morfema.
+
+### 23.2. Tipos de afijos
+
+23.2.1. Prefijo.
+23.2.2. Sufijo.
+23.2.3. Interfijo.
+23.2.4. Infijo.
+23.2.5. Circunfijo.
+23.2.6. Afijo discontinuo.
+23.2.7. Afijo derivativo.
+23.2.8. Afijo flexivo.
+
+### 23.3. Procedimientos de formación léxica
+
+23.3.1. Derivación prefijal.
+23.3.2. Derivación sufijal.
+23.3.3. Derivación parasintética.
+23.3.4. Composición sintagmática.
+23.3.5. Composición ortográfica.
+23.3.6. Composición culta.
+23.3.7. Acronomía.
+23.3.8. Siglación.
+23.3.9. Abreviación.
+23.3.10. Acortamiento.
+23.3.11. Préstamo.
+23.3.12. Calco lingüístico.
+23.3.13. Adaptación fonológica.
+23.3.14. Adaptación ortográfica.
+23.3.15. Lexicalización.
+23.3.16. Conversión o derivación cero.
+23.3.17. Reduplicación.
+
+### 24. ESTRUCTURAS SINTAGMÁTICAS
+
+Un sintagma es un grupo de palabras organizado alrededor de un núcleo.
+
+
+### 24.1. Sintagma nominal
+
+24.1.1. Núcleo nominal.
+24.1.2. Determinante.
+24.1.3. Complemento del nombre.
+24.1.4. Adyacente.
+24.1.5. Modificador directo.
+24.1.6. Modificador indirecto.
+24.1.7. Aposición explicativa.
+24.1.8. Aposición especificativa.
+24.1.9. Sintagma preposicional complementario.
+24.1.10. Oración subordinada de relativo.
+
+### 24.2. Sintagma verbal
+
+24.2.1. Núcleo verbal.
+24.2.2. Complemento directo.
+24.2.3. Complemento indirecto.
+24.2.4. Complemento de régimen.
+24.2.5. Complemento circunstancial.
+24.2.6. Atributo.
+24.2.7. Complemento predicativo.
+24.2.8. Complemento agente.
+24.2.9. Perífrasis verbal.
+24.2.10. Construcción verbal compleja.
+
+### 24.3. Sintagma adjetival
+
+24.3.1. Núcleo adjetival.
+24.3.2. Modificador adverbial.
+24.3.3. Complemento preposicional.
+24.3.4. Complemento comparativo.
+24.3.5. Cuantificador.
+
+### 24.4. Sintagma adverbial
+
+24.4.1. Núcleo adverbial.
+24.4.2. Modificador de grado.
+24.4.3. Complemento adverbial.
+24.4.4. Complemento preposicional.
+
+### 24.5. Sintagma preposicional
+
+24.5.1. Preposición.
+24.5.2. Término de la preposición.
+24.5.3. Complemento nominal.
+24.5.4. Complemento pronominal.
+24.5.5. Complemento oracional.
+
+### 25. MECANISMOS DE CONSTRUCCIÓN ORACIONAL
+
+
+### 25.1. Concordancia
+
+25.1.1. Concordancia nominal.
+25.1.2. Concordancia verbal.
+25.1.3. Concordancia de género.
+25.1.4. Concordancia de número.
+25.1.5. Concordancia de persona.
+25.1.6. Concordancia de tiempo y modo en contextos pertinentes.
+25.1.7. Concordancia de sujeto y predicado.
+25.1.8. Concordancia entre sustantivo y adjetivo.
+
+### 25.2. Régimen gramatical
+
+25.2.1. Régimen verbal.
+25.2.2. Régimen preposicional.
+25.2.3. Régimen nominal.
+25.2.4. Régimen adjetival.
+25.2.5. Selección de complementos.
+
+### 25.3. Relaciones sintácticas
+
+25.3.1. Sujeto y predicado.
+25.3.2. Núcleo y modificador.
+25.3.3. Coordinación.
+25.3.4. Subordinación.
+25.3.5. Yuxtaposición.
+25.3.6. Inciso.
+25.3.7. Complementación.
+25.3.8. Atribución.
+25.3.9. Predicación.
+25.3.10. Interdependencia sintáctica.
+
+### 25.4. Construcciones especiales
+
+25.4.1. Construcciones impersonales.
+25.4.2. Construcciones pasivas perifrásticas.
+25.4.3. Pasivas reflejas.
+25.4.4. Impersonales con se.
+25.4.5. Construcciones medias.
+25.4.6. Construcciones causativas.
+25.4.7. Construcciones copulativas.
+25.4.8. Construcciones semicopulativas.
+25.4.9. Construcciones absolutas.
+25.4.10. Construcciones comparativas.
+25.4.11. Construcciones consecutivas.
+25.4.12. Construcciones enfáticas.
+25.4.13. Construcciones focalizadoras.
+
+### 26. MODALIDAD, MODALIZACIÓN Y ACTITUD DEL AUTOR
+
+Estos componentes permiten expresar la posición del autor respecto a la información comunicada.
+
+
+### 26.1. Modalidad epistémica
+
+26.1.1. Certeza.
+26.1.2. Probabilidad.
+26.1.3. Posibilidad.
+26.1.4. Duda.
+26.1.5. Imposibilidad.
+26.1.6. Inferencia.
+26.1.7. Suposición.
+26.1.8. Conjetura.
+
+### 26.2. Modalidad deóntica
+
+26.2.1. Obligación.
+26.2.2. Prohibición.
+26.2.3. Permiso.
+26.2.4. Autorización.
+26.2.5. Necesidad normativa.
+
+### 26.3. Modalidad dinámica
+
+26.3.1. Capacidad.
+26.3.2. Habilidad.
+26.3.3. Disposición.
+26.3.4. Posibilidad circunstancial.
+
+### 26.4. Modalidad apreciativa
+
+26.4.1. Valoración positiva.
+26.4.2. Valoración negativa.
+26.4.3. Aprobación.
+26.4.4. Desaprobación.
+26.4.5. Admiración.
+26.4.6. Rechazo.
+26.4.7. Preferencia.
+
+### 26.5. Recursos de modalización
+
+26.5.1. Verbos modales.
+26.5.2. Adverbios de certeza.
+26.5.3. Adverbios de duda.
+26.5.4. Adjetivos valorativos.
+26.5.5. Construcciones impersonales.
+26.5.6. Verbos de opinión.
+26.5.7. Expresiones de posibilidad.
+26.5.8. Expresiones de necesidad.
+26.5.9. Marcadores de evidencialidad.
+26.5.10. Expresiones de reserva.
+
+### 27. EVIDENCIALIDAD Y FUENTES DEL CONOCIMIENTO
+
+La evidencialidad comprende los mecanismos que indican de dónde procede la información o cómo se conoce.
+
+27.1. Evidencia directa.
+27.2. Evidencia indirecta.
+27.3. Evidencia perceptiva.
+27.4. Evidencia testimonial.
+27.5. Evidencia documental.
+27.6. Evidencia inferencial.
+27.7. Evidencia deductiva.
+27.8. Evidencia estadística.
+27.9. Información atribuida a terceros.
+27.10. Información de conocimiento general.
+27.11. Información basada en investigaciones.
+27.12. Información basada en observaciones.
+27.13. Información basada en experiencias.
+27.14. Información hipotética.
+27.15. Información especulativa.
+
+### 28. RELACIONES SEMÁNTICAS AVANZADAS
+
+
+### 28.1. Relaciones léxico-semánticas
+
+28.1.1. Sinonimia absoluta.
+28.1.2. Sinonimia parcial.
+28.1.3. Sinonimia contextual.
+28.1.4. Antonimia complementaria.
+28.1.5. Antonimia gradual.
+28.1.6. Antonimia recíproca.
+28.1.7. Hiponimia.
+28.1.8. Hiperonimia.
+28.1.9. Meronimia.
+28.1.10. Holonimia.
+28.1.11. Paronimia.
+28.1.12. Polisemia.
+28.1.13. Homonimia.
+28.1.14. Metáfora lexicalizada.
+28.1.15. Metonimia lexicalizada.
+
+### 28.2. Relaciones conceptuales
+
+28.2.1. Causa y efecto.
+28.2.2. Agente y acción.
+28.2.3. Acción y resultado.
+28.2.4. Instrumento y función.
+28.2.5. Objeto y propiedad.
+28.2.6. Entidad y categoría.
+28.2.7. Parte y totalidad.
+28.2.8. Individuo y colectivo.
+28.2.9. Proceso y etapa.
+28.2.10. Problema y solución.
+28.2.11. Medio y finalidad.
+28.2.12. Condición y consecuencia.
+28.2.13. Contraste y oposición.
+28.2.14. Semejanza y equivalencia.
+28.2.15. Generalización y particularización.
+
+### 28.3. Fenómenos de interpretación
+
+28.3.1. Ambigüedad léxica.
+28.3.2. Ambigüedad sintáctica.
+28.3.3. Ambigüedad semántica.
+28.3.4. Ambigüedad pragmática.
+28.3.5. Vaguedad.
+28.3.6. Indeterminación.
+28.3.7. Imprecisión.
+28.3.8. Presuposición.
+28.3.9. Implicación lógica.
+28.3.10. Implicatura conversacional.
+28.3.11. Inferencia contextual.
+28.3.12. Inferencia pragmática.
+
+### 29. ESTRUCTURAS DE ORGANIZACIÓN DISCURSIVA
+
+
+### 29.1. Secuencias textuales
+
+29.1.1. Secuencia narrativa.
+29.1.2. Secuencia descriptiva.
+29.1.3. Secuencia explicativa.
+29.1.4. Secuencia argumentativa.
+29.1.5. Secuencia dialogal.
+29.1.6. Secuencia instructiva.
+29.1.7. Secuencia expositiva.
+
+### 29.2. Procedimientos de organización
+
+29.2.1. Definición.
+29.2.2. Clasificación.
+29.2.3. División.
+29.2.4. Descomposición.
+29.2.5. Comparación.
+29.2.6. Contraste.
+29.2.7. Ejemplificación.
+29.2.8. Generalización.
+29.2.9. Particularización.
+29.2.10. Descripción.
+29.2.11. Explicación causal.
+29.2.12. Explicación funcional.
+29.2.13. Explicación procesual.
+29.2.14. Argumentación.
+29.2.15. Refutación.
+29.2.16. Interpretación.
+29.2.17. Evaluación.
+29.2.18. Síntesis.
+29.2.19. Recapitulación.
+29.2.20. Reformulación.
+
+### 29.3. Estructuras de progresión informativa
+
+29.3.1. Información conocida.
+29.3.2. Información nueva.
+29.3.3. Información recuperada.
+29.3.4. Información anticipada.
+29.3.5. Información focalizada.
+29.3.6. Información secundaria.
+29.3.7. Información presupuesta.
+29.3.8. Información inferible.
+29.3.9. Información complementaria.
+29.3.10. Información parentética.
+
+### 30. MECANISMOS DE TRANSICIÓN Y ENCADENAMIENTO
+
+
+### 30.1. Transiciones entre oraciones
+
+30.1.1. Transición aditiva.
+30.1.2. Transición adversativa.
+30.1.3. Transición causal.
+30.1.4. Transición consecutiva.
+30.1.5. Transición explicativa.
+30.1.6. Transición comparativa.
+30.1.7. Transición temporal.
+30.1.8. Transición condicional.
+30.1.9. Transición concesiva.
+30.1.10. Transición conclusiva.
+
+### 30.2. Transiciones entre párrafos
+
+30.2.1. Continuidad temática.
+30.2.2. Cambio de perspectiva.
+30.2.3. Ampliación de información.
+30.2.4. Profundización conceptual.
+30.2.5. Introducción de una nueva dimensión.
+30.2.6. Contraste con lo anterior.
+30.2.7. Consecuencia de lo anterior.
+30.2.8. Ejemplificación de lo anterior.
+30.2.9. Recapitulación.
+30.2.10. Cierre de sección.
+
+### 30.3. Mecanismos de enlace
+
+30.3.1. Conectores.
+30.3.2. Pronombres anafóricos.
+30.3.3. Demostrativos.
+30.3.4. Sustituciones léxicas.
+30.3.5. Repeticiones controladas.
+30.3.6. Elipsis.
+30.3.7. Relaciones semánticas.
+30.3.8. Paralelismos sintácticos.
+30.3.9. Continuidad referencial.
+30.3.10. Relaciones de dependencia conceptual.
+
+### 31. RECURSOS DE AMPLIACIÓN Y DESARROLLO DE IDEAS
+
+Estos recursos permiten extender un texto sin limitarse a repetir información.
+
+31.1. Expansión definitoria.
+31.2. Expansión descriptiva.
+31.3. Expansión explicativa.
+31.4. Expansión causal.
+31.5. Expansión histórica.
+31.6. Expansión contextual.
+31.7. Expansión comparativa.
+31.8. Expansión argumentativa.
+31.9. Expansión mediante ejemplos.
+31.10. Expansión mediante analogías.
+31.11. Expansión mediante casos.
+31.12. Expansión mediante escenarios hipotéticos.
+31.13. Expansión mediante consecuencias.
+31.14. Expansión mediante aplicaciones.
+31.15. Expansión mediante excepciones.
+31.16. Expansión mediante matizaciones.
+31.17. Expansión mediante distinciones.
+31.18. Expansión mediante perspectivas alternativas.
+31.19. Expansión mediante antecedentes.
+31.20. Expansión mediante implicaciones.
+
+### 32. MECANISMOS DE PRECISIÓN Y MATIZACIÓN
+
+32.1. Delimitación conceptual.
+32.2. Restricción del significado.
+32.3. Especificación.
+32.4. Cuantificación.
+32.5. Gradación.
+32.6. Atenuación.
+32.7. Intensificación.
+32.8. Excepción.
+32.9. Salvedad.
+32.10. Condición.
+32.11. Reserva.
+32.12. Rectificación.
+32.13. Corrección.
+32.14. Distinción terminológica.
+32.15. Definición contextual.
+32.16. Aclaración de alcance.
+32.17. Precisión temporal.
+32.18. Precisión espacial.
+32.19. Precisión causal.
+32.20. Precisión metodológica.
+
+### 33. RECURSOS DE VARIACIÓN LÉXICA
+
+
+### 33.1. Sustitución léxica
+
+33.1.1. Sinónimo contextual.
+33.1.2. Hiperónimo.
+33.1.3. Hipónimo.
+33.1.4. Expresión equivalente.
+33.1.5. Paráfrasis nominal.
+33.1.6. Paráfrasis verbal.
+33.1.7. Reformulación conceptual.
+33.1.8. Pronombre sustitutorio.
+
+### 33.2. Variación de vocabulario
+
+33.2.1. Vocabulario general.
+33.2.2. Vocabulario específico.
+33.2.3. Vocabulario técnico.
+33.2.4. Vocabulario académico.
+33.2.5. Vocabulario culto.
+33.2.6. Vocabulario cotidiano.
+33.2.7. Vocabulario abstracto.
+33.2.8. Vocabulario concreto.
+33.2.9. Vocabulario evaluativo.
+33.2.10. Vocabulario descriptivo.
+
+### 33.3. Fenómenos que deben controlarse
+
+33.3.1. Repetición excesiva.
+33.3.2. Redundancia.
+33.3.3. Pleonasmo.
+33.3.4. Cacofonía.
+33.3.5. Muletillas.
+33.3.6. Pobreza léxica.
+33.3.7. Imprecisión terminológica.
+33.3.8. Ambigüedad involuntaria.
+33.3.9. Uso impropio de sinónimos.
+33.3.10. Variación léxica artificial.
+
+### 34. RITMO Y CADENCIA DE LA PROSA
+
+34.1. Longitud de las oraciones.
+34.2. Longitud de los párrafos.
+34.3. Alternancia sintáctica.
+34.4. Ritmo rápido.
+34.5. Ritmo pausado.
+34.6. Ritmo uniforme.
+34.7. Ritmo variable.
+34.8. Pausas sintácticas.
+34.9. Pausas semánticas.
+34.10. Encadenamiento de cláusulas.
+34.11. Periodos sintácticos extensos.
+34.12. Oraciones breves de énfasis.
+34.13. Repetición rítmica.
+34.14. Paralelismo.
+34.15. Cadencia conclusiva.
+34.16. Flujo narrativo.
+34.17. Flujo expositivo.
+34.18. Flujo argumentativo.
+
+### 35. RECURSOS DE EXPRESIVIDAD Y FIGURACIÓN
+
+
+### 35.1. Figuras de dicción
+
+35.1.1. Aliteración.
+35.1.2. Onomatopeya.
+35.1.3. Anáfora.
+35.1.4. Epífora.
+35.1.5. Anadiplosis.
+35.1.6. Epanadiplosis.
+35.1.7. Polisíndeton.
+35.1.8. Asíndeton.
+35.1.9. Paronomasia.
+35.1.10. Calambur.
+
+### 35.2. Figuras de pensamiento
+
+35.2.1. Hipérbole.
+35.2.2. Antítesis.
+35.2.3. Paradoja.
+35.2.4. Ironía.
+35.2.5. Prosopopeya.
+35.2.6. Interrogación retórica.
+35.2.7. Exclamación retórica.
+35.2.8. Apóstrofe.
+35.2.9. Gradación.
+35.2.10. Preterición.
+
+### 35.3. Tropos
+
+35.3.1. Metáfora.
+35.3.2. Metonimia.
+35.3.3. Sinécdoque.
+35.3.4. Alegoría.
+35.3.5. Símbolo.
+35.3.6. Sinestesia.
+35.3.7. Antonomasia.
+35.3.8. Catacresis.
+
+### 35.4. Figuras de construcción
+
+35.4.1. Hipérbaton.
+35.4.2. Quiasmo.
+35.4.3. Paralelismo.
+35.4.4. Zeugma.
+35.4.5. Elipsis retórica.
+35.4.6. Enumeración.
+35.4.7. Correlación.
+35.4.8. Encabalgamiento sintáctico, en contextos de prosa con intención rítmica o literaria.
+
+### 36. COMPONENTES DE LA VOZ AUTORAL
+
+36.1. Identidad discursiva.
+36.2. Perspectiva del autor.
+36.3. Posicionamiento ideológico.
+36.4. Posicionamiento epistemológico.
+36.5. Actitud crítica.
+36.6. Actitud reflexiva.
+36.7. Actitud objetiva.
+36.8. Actitud subjetiva.
+36.9. Grado de implicación.
+36.10. Distancia discursiva.
+36.11. Autoridad expresiva.
+36.12. Credibilidad.
+36.13. Personalidad estilística.
+36.14. Tono emocional.
+36.15. Tono intelectual.
+36.16. Tono institucional.
+36.17. Tono pedagógico.
+36.18. Tono persuasivo.
+
+### 37. COMPONENTES DE LA EXPERIENCIA DEL LECTOR
+
+37.1. Comprensibilidad.
+37.2. Legibilidad.
+37.3. Accesibilidad léxica.
+37.4. Familiaridad terminológica.
+37.5. Carga cognitiva.
+37.6. Densidad informativa.
+37.7. Facilidad de seguimiento.
+37.8. Continuidad de lectura.
+37.9. Claridad referencial.
+37.10. Anticipación de información.
+37.11. Activación de conocimientos previos.
+37.12. Generación de expectativas.
+37.13. Resolución de expectativas.
+37.14. Comprensión literal.
+37.15. Comprensión inferencial.
+37.16. Comprensión crítica.
+37.17. Comprensión interpretativa.
+37.18. Retención de información.
+37.19. Integración conceptual.
+37.20. Elaboración mental.
+
+### 38. COMPONENTES DE LA COMPRENSIÓN PROFUNDA
+
+38.1. Identificación del tema.
+38.2. Identificación de la tesis.
+38.3. Reconocimiento de conceptos.
+38.4. Identificación de relaciones.
+38.5. Interpretación de términos.
+38.6. Reconstrucción de argumentos.
+38.7. Detección de presuposiciones.
+38.8. Identificación de implicaciones.
+38.9. Reconocimiento de contradicciones.
+38.10. Evaluación de evidencias.
+38.11. Comparación de perspectivas.
+38.12. Inferencia de información implícita.
+38.13. Síntesis conceptual.
+38.14. Evaluación crítica.
+38.15. Aplicación del conocimiento.
+38.16. Transferencia conceptual.
+38.17. Reflexión metacognitiva.
+
+### 39. COMPONENTES DE LA METACOGNICIÓN APLICADA A LA ESCRITURA
+
+39.1. Planificación del texto.
+39.2. Establecimiento de objetivos.
+39.3. Selección de información.
+39.4. Organización conceptual.
+39.5. Supervisión de la redacción.
+39.6. Supervisión de la coherencia.
+39.7. Supervisión de la cohesión.
+39.8. Evaluación de la claridad.
+39.9. Detección de dificultades.
+39.10. Identificación de redundancias.
+39.11. Corrección de errores.
+39.12. Reorganización del contenido.
+39.13. Revisión de argumentos.
+39.14. Evaluación de resultados.
+39.15. Reflexión sobre el proceso.
+39.16. Autorregulación de la escritura.
+
+### 40. COMPONENTES EDITORIALES Y DE PRESENTACIÓN
+
+40.1. Título principal.
+40.2. Subtítulo.
+40.3. Intertítulos.
+40.4. Encabezados.
+40.5. Cuerpo de texto.
+40.6. Párrafos.
+40.7. Epígrafes.
+40.8. Citas destacadas.
+40.9. Notas.
+40.10. Referencias.
+40.11. Bibliografía.
+40.12. Glosario.
+40.13. Índice.
+40.14. Apéndices.
+40.15. Anexos.
+40.16. Colofón.
+40.17. Créditos editoriales.
+40.18. Elementos paratextuales.
