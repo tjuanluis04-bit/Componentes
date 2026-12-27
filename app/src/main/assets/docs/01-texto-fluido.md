@@ -24,36 +24,36 @@ Es el conjunto de elementos que organizan el contenido y permiten que las ideas 
 
 ### 1.2. Organización macroestructural
 
-1.2.1. Tema central.
-1.2.2. Idea principal.
-1.2.3. Ideas secundarias.
-1.2.4. Ideas complementarias.
-1.2.5. Ideas subordinadas.
-1.2.6. Ideas derivadas.
-1.2.7. Ideas implícitas.
-1.2.8. Ideas explícitas.
-1.2.9. Información contextual.
-1.2.10. Información explicativa.
-1.2.11. Información argumentativa.
-1.2.12. Información descriptiva.
-1.2.13. Información narrativa.
-1.2.14. Información interpretativa.
-1.2.15. Información conclusiva.
+1.2.1. Tema central: asunto del que trata el texto en su conjunto.
+1.2.2. Idea principal: lo más importante que el texto afirma sobre el tema.
+1.2.3. Ideas secundarias: desarrollan, explican o apoyan la idea principal.
+1.2.4. Ideas complementarias: añaden detalles que enriquecen el texto sin ser imprescindibles.
+1.2.5. Ideas subordinadas: dependen de otra idea de mayor jerarquía para tener sentido.
+1.2.6. Ideas derivadas: surgen como consecuencia o prolongación de una idea anterior.
+1.2.7. Ideas implícitas: no se dicen de forma directa y el lector las deduce.
+1.2.8. Ideas explícitas: aparecen expresadas directamente en el texto.
+1.2.9. Información contextual: sitúa el tema en su tiempo, lugar y circunstancias.
+1.2.10. Información explicativa: aclara qué es algo, cómo funciona o por qué ocurre.
+1.2.11. Información argumentativa: aporta razones y pruebas para sostener una postura.
+1.2.12. Información descriptiva: presenta los rasgos de una persona, objeto, lugar o situación.
+1.2.13. Información narrativa: relata acontecimientos que suceden en el tiempo.
+1.2.14. Información interpretativa: propone qué significan o implican unos hechos o datos.
+1.2.15. Información conclusiva: recoge el resultado o balance de lo expuesto.
 
 ### 1.3. Organización secuencial
 
-1.3.1. Orden cronológico.
-1.3.2. Orden lógico.
-1.3.3. Orden deductivo.
-1.3.4. Orden inductivo.
-1.3.5. Orden analítico.
-1.3.6. Orden sintético.
-1.3.7. Orden causal.
-1.3.8. Orden comparativo.
-1.3.9. Orden progresivo.
-1.3.10. Orden retrospectivo.
-1.3.11. Orden temático.
-1.3.12. Orden problemático-resolutivo.
+1.3.1. Orden cronológico: presenta los hechos en la secuencia en que ocurrieron.
+1.3.2. Orden lógico: organiza las ideas según cómo se relacionan y se apoyan entre sí.
+1.3.3. Orden deductivo: va de una afirmación general a los casos particulares.
+1.3.4. Orden inductivo: parte de casos particulares para llegar a una idea general.
+1.3.5. Orden analítico: divide un todo en partes y examina cada una.
+1.3.6. Orden sintético: reúne las partes en una visión de conjunto.
+1.3.7. Orden causal: encadena las ideas como causas y efectos.
+1.3.8. Orden comparativo: expone semejanzas y diferencias entre dos o más elementos.
+1.3.9. Orden progresivo: avanza por grados, por ejemplo de lo simple a lo complejo.
+1.3.10. Orden retrospectivo: parte de un momento posterior y vuelve a hechos anteriores.
+1.3.11. Orden temático: agrupa el contenido por asuntos o subtemas.
+1.3.12. Orden problemático-resolutivo: plantea un problema y después propone soluciones.
 
 ### 2. PÁRRAFOS Y SUS COMPONENTES
 
@@ -61,26 +61,26 @@ El párrafo es una unidad de organización textual que desarrolla una idea o un 
 
 ### 2.1. Tipos de párrafos según su función
 
-2.1.1. Párrafo introductorio.
-2.1.2. Párrafo de desarrollo.
-2.1.3. Párrafo explicativo.
-2.1.4. Párrafo descriptivo.
-2.1.5. Párrafo narrativo.
-2.1.6. Párrafo argumentativo.
-2.1.7. Párrafo expositivo.
-2.1.8. Párrafo comparativo.
-2.1.9. Párrafo contrastivo.
-2.1.10. Párrafo causal.
-2.1.11. Párrafo consecutivo.
-2.1.12. Párrafo ejemplificativo.
-2.1.13. Párrafo analítico.
-2.1.14. Párrafo interpretativo.
-2.1.15. Párrafo transicional.
-2.1.16. Párrafo recapitulativo.
-2.1.17. Párrafo conclusivo.
-2.1.18. Párrafo de contextualización.
-2.1.19. Párrafo de definición.
-2.1.20. Párrafo de problema y solución.
+2.1.1. Párrafo introductorio: presenta el tema y anticipa cómo se va a tratar.
+2.1.2. Párrafo de desarrollo: amplía una idea con explicaciones, ejemplos o argumentos.
+2.1.3. Párrafo explicativo: aclara un concepto o un proceso para que se entienda.
+2.1.4. Párrafo descriptivo: presenta los rasgos de una persona, objeto, lugar o situación.
+2.1.5. Párrafo narrativo: relata hechos que suceden en el tiempo.
+2.1.6. Párrafo argumentativo: defiende una postura con razones y pruebas.
+2.1.7. Párrafo expositivo: transmite información sobre un tema de manera objetiva.
+2.1.8. Párrafo comparativo: relaciona dos o más elementos según sus semejanzas y diferencias.
+2.1.9. Párrafo contrastivo: destaca las diferencias u oposiciones entre ideas o elementos.
+2.1.10. Párrafo causal: explica las causas de un hecho o fenómeno.
+2.1.11. Párrafo consecutivo: expone los efectos o consecuencias que se derivan de algo.
+2.1.12. Párrafo ejemplificativo: ilustra una idea con casos concretos.
+2.1.13. Párrafo analítico: descompone un asunto en partes y examina cada una.
+2.1.14. Párrafo interpretativo: ofrece una lectura del sentido de unos hechos o datos.
+2.1.15. Párrafo transicional: enlaza lo ya dicho con lo que viene a continuación.
+2.1.16. Párrafo recapitulativo: retoma y resume las ideas principales expuestas.
+2.1.17. Párrafo conclusivo: cierra el texto con el resultado o balance del razonamiento.
+2.1.18. Párrafo de contextualización: sitúa el tema en su tiempo, lugar y antecedentes.
+2.1.19. Párrafo de definición: explica el significado preciso de un término o concepto.
+2.1.20. Párrafo de problema y solución: plantea una dificultad y propone cómo resolverla.
 
 ### 2.2. Componentes internos del párrafo
 
@@ -97,16 +97,16 @@ El párrafo es una unidad de organización textual que desarrolla una idea o un 
 
 ### 2.3. Características estructurales
 
-2.3.1. Unidad temática.
-2.3.2. Coherencia interna.
-2.3.3. Cohesión interna.
-2.3.4. Continuidad conceptual.
-2.3.5. Progresión informativa.
-2.3.6. Extensión.
-2.3.7. Densidad informativa.
-2.3.8. Distribución de oraciones.
-2.3.9. Relación con párrafos anteriores.
-2.3.10. Relación con párrafos posteriores.
+2.3.1. Unidad temática: concentración del párrafo en un solo asunto.
+2.3.2. Coherencia interna: compatibilidad lógica entre las ideas que contiene.
+2.3.3. Cohesión interna: enlace de sus oraciones mediante conectores, referencias y otros recursos.
+2.3.4. Continuidad conceptual: mantenimiento de los mismos conceptos sin saltos bruscos.
+2.3.5. Progresión informativa: avance en el que cada oración aporta algo nuevo.
+2.3.6. Extensión: cantidad de palabras, oraciones o líneas que ocupa.
+2.3.7. Densidad informativa: cantidad de información en relación con su extensión.
+2.3.8. Distribución de oraciones: orden y reparto de las oraciones dentro del párrafo.
+2.3.9. Relación con párrafos anteriores: modo en que retoma o amplía lo ya dicho.
+2.3.10. Relación con párrafos posteriores: modo en que anticipa o prepara lo que sigue.
 
 ### 3. ORACIONES Y ESTRUCTURAS SINTÁCTICAS
 
