@@ -49,6 +49,21 @@ summary b{font:700 1.2rem serif;color:var(--acc);margin-right:6px}
 .ok{border-color:#1F9D55}
 .no{border-color:#D64545}
 mark{background:#FFD966;color:#16213E;border-radius:2px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px}
+.chip{flex:none;min-height:40px;padding:0 16px;border:1px solid var(--line);border-radius:20px}
+.chip.on{background:var(--acc);color:var(--bg)}
+.inv{margin:12px 0;background:var(--card);border-radius:16px;overflow:hidden}
+.inv a{display:block;color:inherit;text-decoration:none}
+.inv img,.ph{display:block;width:100%;aspect-ratio:16/6;object-fit:cover}
+.ph{background:linear-gradient(120deg,#3547C9,#9AA8FF)}
+.inv b{display:block;font:700 1.1rem/1.3 serif;padding:12px 16px 4px}
+.inv .soft{display:block;padding:0 16px;margin:0}
+.inv .tools{padding:0 16px}
+.assign label{display:flex;gap:10px;align-items:center;min-height:44px;padding:0 16px}
+label.btn{text-align:left}
+input[type=checkbox]{flex:none;width:20px;height:20px;padding:0;accent-color:var(--acc)}
+.chk{margin-top:12px}
+nav button{min-width:0;font-size:.65rem}
 </style>
 <header></header>
 <main></main>
@@ -92,7 +107,7 @@ function parse(text){
   d.secs.forEach((s,j)=>walk(s,null,''+j));
   return d;
 }
-const docs=(window.Android?JSON.parse(Android.docs()):[]).map(parse);
+let docs=[];
 
 let d=null,di=null,tab='tree',q='',cur=null,ok=0,seen=0,size=load('size',0),favs=new Set(load('fav',[]));
 const path=x=>x.up?path(x.up)+' › '+x.t:x.t;
@@ -129,7 +144,7 @@ function found(x,hit){
 function tree(){
   if(q){$('#list').innerHTML=d.secs.map(s=>found(s,false)).join('')||'<p class="soft">No hay coincidencias. Prueba con otra palabra.</p>';return}
   $('#list').innerHTML=d.secs.map(s=>(s.part?`<div class="part">${s.part.map(t=>`<p class="soft">${esc(t)}</p>`).join('')}</div>`:'')+box(s)).join('');
-  load('open'+di,[]).sort((a,b)=>a.split('.').length-b.split('.').length).forEach(id=>{const el=$(`details[data-id="${id}"]`);if(el){fill(el);el.open=true}});
+  load('open'+d.id,[]).sort((a,b)=>a.split('.').length-b.split('.').length).forEach(id=>{const el=$(`details[data-id="${id}"]`);if(el){fill(el);el.open=true}});
 }
 
 const VIEWS={
@@ -159,7 +174,7 @@ const TABS=[['tree','Árbol','tree'],['fav','Favoritos','star'],['cards','Tarjet
 const zoom=()=>document.documentElement.style.fontSize=[100,115,130][size%3]+'%';
 
 function render(){
-  const one=docs.length===1;
+  const one=false;
   di=one?0:location.hash?+location.hash.slice(1):null;
   d=di===null?null:docs[di];
   q='';
@@ -169,12 +184,12 @@ function render(){
   $('nav').hidden=!d;
   $('nav').innerHTML=TABS.map(([k,l,i])=>`<button data-tab="${k}" class="${k===tab?'on':''}">${icon(i)}${l}</button>`).join('');
   if(!d){
-    $('main').innerHTML='<h1>Componentes</h1>'+docs.map((x,i)=>`<a class="doc" href="#${i}">${icon('doc')}<div><b>${esc(x.title)}</b><span class="soft">${x.secs.length} secciones, ${x.all.length} componentes</span></div></a>`).join('');
+    library();
   }else if(tab==='tree'){
     $('main').innerHTML=`<h1>${esc(d.title)}</h1>${d.intro.map(p=>`<p class="soft">${esc(p)}</p>`).join('')}<div id="list"></div>`;
     tree();
     let t;$('input').oninput=e=>{clearTimeout(t);t=setTimeout(()=>{q=norm(e.target.value.trim());tree()},200)};
-    scrollTo(0,load('y'+di,0));
+    scrollTo(0,load('y'+d.id,0));
     return;
   }else $('main').innerHTML=VIEWS[tab]();
   scrollTo(0,0);
@@ -186,12 +201,12 @@ function crumb(){
   $('.crumb').textContent=el&&el.getBoundingClientRect().top<h?path(d.byId[el.dataset.id]):'';
 }
 let st;
-addEventListener('scroll',()=>{clearTimeout(st);st=setTimeout(()=>{if(d&&tab==='tree'&&!q)save('y'+di,scrollY);crumb()},100)});
+addEventListener('scroll',()=>{clearTimeout(st);st=setTimeout(()=>{if(d&&tab==='tree'&&!q)save('y'+d.id,scrollY);crumb()},100)});
 document.addEventListener('toggle',e=>{
   const el=e.target;
   if(!el.dataset.id)return;
   if(el.open)fill(el);
-  save('open'+di,[...document.querySelectorAll('details[data-id][open]')].map(x=>x.dataset.id));
+  save('open'+d.id,[...document.querySelectorAll('details[data-id][open]')].map(x=>x.dataset.id));
 },true);
 document.addEventListener('click',e=>{
   const b=e.target.closest('button');
@@ -219,9 +234,6 @@ document.addEventListener('click',e=>{
     $('main .soft').textContent=`Aciertos: ${ok} de ${seen}`;
   }
 });
-onhashchange=()=>{tab='tree';render()};
-zoom();
-const last=load('last','');
-if(!location.hash&&last&&docs.length>1)location.hash=last;else render();
 </script>
+<script src="mas.js"></script>
 </html>
