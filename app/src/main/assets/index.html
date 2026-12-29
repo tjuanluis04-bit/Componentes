@@ -9,7 +9,7 @@
 body{background:var(--bg);color:var(--ink);font:1rem/1.55 sans-serif;overflow-wrap:anywhere}
 header{position:sticky;top:0;z-index:1;background:var(--bg);border-bottom:1px solid var(--line)}
 .bar{display:flex;gap:4px;align-items:center;padding:8px}
-.crumb{padding:0 16px 8px;font-size:.8rem;color:var(--acc)}
+.crumb{position:absolute;top:100%;left:0;right:0;padding:4px 16px 8px;background:var(--bg);border-bottom:1px solid var(--line);font-size:.8rem;color:var(--acc);pointer-events:none}
 .crumb:empty{display:none}
 nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--bg);border-top:1px solid var(--line)}
 nav[hidden]{display:none}
@@ -64,6 +64,15 @@ label.btn{text-align:left}
 input[type=checkbox]{flex:none;width:20px;height:20px;padding:0;accent-color:var(--acc)}
 .chk{margin-top:12px}
 nav button{min-width:0;font-size:.65rem}
+.apps{padding:12px 16px 0;font-size:.85rem}
+.apps b{display:block;color:var(--acc)}
+.apps small,.apps p{color:var(--soft)}
+.apps em{font-style:normal;font-weight:700;color:var(--ink)}
+main>.apps{padding:0;margin-bottom:12px}
+.assign summary{padding:0 16px}
+.assign label{align-items:flex-start;padding:8px 16px}
+textarea,.campo{display:block;width:100%;margin-bottom:10px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit}
+.tag{padding:8px 0;border-bottom:1px dotted var(--line)}
 </style>
 <header></header>
 <main></main>
@@ -86,9 +95,9 @@ function parse(text){
   for(let l of text.split('\n')){
     l=l.replace(/\\/g,'').trim();
     if(!l)continue;
-    const h=l.match(/^#+\s*(.*)/),top=p[p.length-1];
+    const h=l.match(/^#+\s+(.*)/),top=p[p.length-1];
     if(h){
-      if(m=h[1].match(/^(\d+(?:\.\d+)*)\.\s*(.*)/)){
+      if(m=h[1].match(/^(\d+(?:\.\d+)*)(?:\.|\s)\s*(.*)/)){
         const x={n:m[1],t:nice(m[2]),note:'',items:[],kids:[]};
         if(depth(x)===1){x.part=part;part=null;d.secs.push(x);p=[x]}
         else if(top){
@@ -186,7 +195,7 @@ function render(){
   if(!d){
     library();
   }else if(tab==='tree'){
-    $('main').innerHTML=`<h1>${esc(d.title)}</h1>${d.intro.map(p=>`<p class="soft">${esc(p)}</p>`).join('')}<div id="list"></div>`;
+    $('main').innerHTML=`<h1>${esc(d.title)}</h1>${apps(d.id)}${d.intro.map(p=>`<p class="soft">${esc(p)}</p>`).join('')}<div id="list"></div>`;
     tree();
     let t;$('input').oninput=e=>{clearTimeout(t);t=setTimeout(()=>{q=norm(e.target.value.trim());tree()},200)};
     scrollTo(0,load('y'+d.id,0));
@@ -236,4 +245,5 @@ document.addEventListener('click',e=>{
 });
 </script>
 <script src="mas.js"></script>
+<script src="etiquetas.js"></script>
 </html>
